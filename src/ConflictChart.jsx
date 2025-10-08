@@ -83,7 +83,7 @@ const ConflictEconomicChart = () => {
             style={{ clipPath: conflictClipPath }}
           ></div>
           <span className="axis-label y-axis-label">Actividad Económica</span>
-          <span className="axis-label x-axis-label">Conflicto Bélico</span>
+          <span className="axis-label x-axis-label">Conflictividad</span>
         </div>
 
         <div className="controls">

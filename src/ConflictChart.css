@@ -115,13 +115,15 @@ body {
 }
 
 .y-axis-label {
-  left: -60px;
+  position:relative;
+  left: -150px;
   top: 50%;
   transform: translateY(-50%) rotate(-90deg);
 }
 
 .x-axis-label {
-  bottom: 20px;
+  position:absolute;
+  bottom: 10px;
   left: 50%;
   transform: translateX(-50%);
 }
